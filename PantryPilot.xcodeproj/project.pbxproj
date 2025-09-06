@@ -1,0 +1,129 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		APP_MAIN_SWIFT /* PantryPilotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = APP_MAIN_FILE; };
+		CONTENT_VIEW_SWIFT /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CONTENT_VIEW_FILE; };
+		MODELS_SWIFT /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = MODELS_FILE; };
+		SERVICES_SWIFT /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = SERVICES_FILE; };
+		RECOMMENDER_SWIFT /* Recommender.swift in Sources */ = {isa = PBXBuildFile; fileRef = RECOMMENDER_FILE; };
+		UTILS_SWIFT /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = UTILS_FILE; };
+		PLAN_VIEW_SWIFT /* PlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PLAN_VIEW_FILE; };
+		INVENTORY_VIEW_SWIFT /* InventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = INVENTORY_VIEW_FILE; };
+		DEALS_VIEW_SWIFT /* DealsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEALS_VIEW_FILE; };
+		RECIPES_VIEW_SWIFT /* RecipesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = RECIPES_VIEW_FILE; };
+		ACCOUNT_VIEW_SWIFT /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACCOUNT_VIEW_FILE; };
+		ONBOARDING_VIEW_SWIFT /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ONBOARDING_VIEW_FILE; };
+		IAP_SWIFT /* IAPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = IAP_FILE; };
+		BG_SWIFT /* BackgroundTasksManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG_FILE; };
+		INTENTS_SWIFT /* AppShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = INTENTS_FILE; };
+		ASSETS_CATALOG /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ASSETS_FILE; };
+		DATA_RECIPES /* sample_recipes.json in Resources */ = {isa = PBXBuildFile; fileRef = DATA_RECIPES_FILE; };
+		DATA_DEALS /* sample_deals.json in Resources */ = {isa = PBXBuildFile; fileRef = DATA_DEALS_FILE; };
+		DATA_INVENTORY /* sample_inventory.json in Resources */ = {isa = PBXBuildFile; fileRef = DATA_INVENTORY_FILE; };
+		TESTS_ALLERGEN /* AllergenGuardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TESTS_ALLERGEN_FILE; };
+		TESTS_PLAN /* PlanServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TESTS_PLAN_FILE; };
+		TESTS_GROCERY /* GroceryListServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TESTS_GROCERY_FILE; };
+		UITESTS_MAIN /* PantryPilotUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = UITESTS_MAIN_FILE; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		APP_PRODUCT /* PantryPilot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PantryPilot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		APP_MAIN_FILE /* PantryPilot/PantryPilotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantryPilotApp.swift; sourceTree = "<group>"; };
+		CONTENT_VIEW_FILE /* PantryPilot/ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		MODELS_FILE /* PantryPilot/Models/Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		SERVICES_FILE /* PantryPilot/Services/Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		RECOMMENDER_FILE /* PantryPilot/Recommender/Recommender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recommender.swift; sourceTree = "<group>"; };
+		UTILS_FILE /* PantryPilot/Utils/Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utils.swift; sourceTree = "<group>"; };
+		PLAN_VIEW_FILE /* PantryPilot/Views/PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
+		INVENTORY_VIEW_FILE /* PantryPilot/Views/InventoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryView.swift; sourceTree = "<group>"; };
+		DEALS_VIEW_FILE /* PantryPilot/Views/DealsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealsView.swift; sourceTree = "<group>"; };
+		RECIPES_VIEW_FILE /* PantryPilot/Views/RecipesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipesView.swift; sourceTree = "<group>"; };
+		ACCOUNT_VIEW_FILE /* PantryPilot/Views/AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
+		ONBOARDING_VIEW_FILE /* PantryPilot/Views/OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		IAP_FILE /* PantryPilot/StoreKit/IAPManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAPManager.swift; sourceTree = "<group>"; };
+		BG_FILE /* PantryPilot/Background/BackgroundTasksManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundTasksManager.swift; sourceTree = "<group>"; };
+		INTENTS_FILE /* PantryPilot/Intents/AppShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShortcuts.swift; sourceTree = "<group>"; };
+		ASSETS_FILE /* PantryPilot/Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DATA_RECIPES_FILE /* PantryPilot/Data/sample_recipes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sample_recipes.json; sourceTree = "<group>"; };
+		DATA_DEALS_FILE /* PantryPilot/Data/sample_deals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sample_deals.json; sourceTree = "<group>"; };
+		DATA_INVENTORY_FILE /* PantryPilot/Data/sample_inventory.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sample_inventory.json; sourceTree = "<group>"; };
+		TESTS_PRODUCT /* PantryPilotTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PantryPilotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		UITESTS_PRODUCT /* PantryPilotUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PantryPilotUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		TESTS_ALLERGEN_FILE /* PantryPilotTests/AllergenGuardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllergenGuardTests.swift; sourceTree = "<group>"; };
+		TESTS_PLAN_FILE /* PantryPilotTests/PlanServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanServiceTests.swift; sourceTree = "<group>"; };
+		TESTS_GROCERY_FILE /* PantryPilotTests/GroceryListServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryListServiceTests.swift; sourceTree = "<group>"; };
+		UITESTS_MAIN_FILE /* PantryPilotUITests/PantryPilotUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantryPilotUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		APP_FRAMEWORKS /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ROOT /* Project */ = {isa = PBXGroup; children = ( APP_GROUP, TESTS_GROUP, UITESTS_GROUP, PRODUCTS_GROUP ); sourceTree = "<group>"; };
+		PRODUCTS_GROUP /* Products */ = {isa = PBXGroup; children = ( APP_PRODUCT, TESTS_PRODUCT, UITESTS_PRODUCT ); name = Products; sourceTree = "<group>"; };
+		APP_GROUP /* PantryPilot */ = {isa = PBXGroup; path = PantryPilot; sourceTree = "<group>"; children = ( APP_MAIN_FILE, CONTENT_VIEW_FILE, MODELS_GROUP, SERVICES_GROUP, RECOMMENDER_GROUP, VIEWS_GROUP, STOREKIT_GROUP, BACKGROUND_GROUP, INTENTS_GROUP, DATA_GROUP, RES_GROUP, UTILS_GROUP ); };
+		MODELS_GROUP /* Models */ = {isa = PBXGroup; path = Models; sourceTree = "<group>"; children = ( MODELS_FILE ); };
+		SERVICES_GROUP /* Services */ = {isa = PBXGroup; path = Services; sourceTree = "<group>"; children = ( SERVICES_FILE ); };
+		RECOMMENDER_GROUP /* Recommender */ = {isa = PBXGroup; path = Recommender; sourceTree = "<group>"; children = ( RECOMMENDER_FILE ); };
+		VIEWS_GROUP /* Views */ = {isa = PBXGroup; path = Views; sourceTree = "<group>"; children = ( PLAN_VIEW_FILE, INVENTORY_VIEW_FILE, DEALS_VIEW_FILE, RECIPES_VIEW_FILE, ACCOUNT_VIEW_FILE, ONBOARDING_VIEW_FILE ); };
+		STOREKIT_GROUP /* StoreKit */ = {isa = PBXGroup; path = StoreKit; sourceTree = "<group>"; children = ( IAP_FILE ); };
+		BACKGROUND_GROUP /* Background */ = {isa = PBXGroup; path = Background; sourceTree = "<group>"; children = ( BG_FILE ); };
+		INTENTS_GROUP /* Intents */ = {isa = PBXGroup; path = Intents; sourceTree = "<group>"; children = ( INTENTS_FILE ); };
+		DATA_GROUP /* Data */ = {isa = PBXGroup; path = Data; sourceTree = "<group>"; children = ( DATA_RECIPES_FILE, DATA_DEALS_FILE, DATA_INVENTORY_FILE ); };
+		RES_GROUP /* Resources */ = {isa = PBXGroup; path = Resources; sourceTree = "<group>"; children = ( ASSETS_FILE ); };
+		UTILS_GROUP /* Utils */ = {isa = PBXGroup; path = Utils; sourceTree = "<group>"; children = ( UTILS_FILE ); };
+		TESTS_GROUP /* PantryPilotTests */ = {isa = PBXGroup; path = PantryPilotTests; sourceTree = "<group>"; children = ( TESTS_ALLERGEN_FILE, TESTS_PLAN_FILE, TESTS_GROCERY_FILE ); };
+		UITESTS_GROUP /* PantryPilotUITests */ = {isa = PBXGroup; path = PantryPilotUITests; sourceTree = "<group>"; children = ( UITESTS_MAIN_FILE ); };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		APP_TARGET /* PantryPilot */ = {isa = PBXNativeTarget; buildConfigurationList = APP_BCL; buildPhases = ( APP_SOURCES, APP_RESOURCES, APP_FRAMEWORKS ); buildRules = ( ); dependencies = ( ); name = PantryPilot; productName = PantryPilot; productReference = APP_PRODUCT; productType = "com.apple.product-type.application"; };
+		TESTS_TARGET /* PantryPilotTests */ = {isa = PBXNativeTarget; buildConfigurationList = TESTS_BCL; buildPhases = ( TESTS_SOURCES ); buildRules = ( ); dependencies = ( ); name = PantryPilotTests; productName = PantryPilotTests; productReference = TESTS_PRODUCT; productType = "com.apple.product-type.bundle.unit-test"; };
+		UITESTS_TARGET /* PantryPilotUITests */ = {isa = PBXNativeTarget; buildConfigurationList = UITESTS_BCL; buildPhases = ( UITESTS_SOURCES ); buildRules = ( ); dependencies = ( ); name = PantryPilotUITests; productName = PantryPilotUITests; productReference = UITESTS_PRODUCT; productType = "com.apple.product-type.bundle.ui-testing"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJECT /* Project object */ = {isa = PBXProject; attributes = { LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; ORGANIZATIONNAME = ""; TargetAttributes = { APP_TARGET = { CreatedOnToolsVersion = 15.0; }; }; }; buildConfigurationList = PROJ_BCL; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = ( en ); mainGroup = ROOT; productRefGroup = PRODUCTS_GROUP; projectDirPath = ""; projectRoot = ""; targets = ( APP_TARGET, TESTS_TARGET, UITESTS_TARGET ); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		APP_RESOURCES /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ( ASSETS_CATALOG, DATA_RECIPES, DATA_DEALS, DATA_INVENTORY ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		APP_SOURCES /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ( APP_MAIN_SWIFT, CONTENT_VIEW_SWIFT, MODELS_SWIFT, SERVICES_SWIFT, RECOMMENDER_SWIFT, PLAN_VIEW_SWIFT, INVENTORY_VIEW_SWIFT, DEALS_VIEW_SWIFT, RECIPES_VIEW_SWIFT, ACCOUNT_VIEW_SWIFT, IAP_SWIFT, BG_SWIFT, INTENTS_SWIFT, UTILS_SWIFT, ONBOARDING_VIEW_SWIFT ); runOnlyForDeploymentPostprocessing = 0; };
+		TESTS_SOURCES /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ( TESTS_ALLERGEN, TESTS_PLAN, TESTS_GROCERY ); runOnlyForDeploymentPostprocessing = 0; };
+		UITESTS_SOURCES /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ( UITESTS_MAIN ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		APP_DEBUG /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks" ); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PantryPilot; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTED_PLATFORMS = "iphonesimulator iphoneos"; DEVELOPMENT_TEAM = ""; };
+ 		name = Debug; };
+		APP_RELEASE /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks" ); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PantryPilot; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTED_PLATFORMS = "iphonesimulator iphoneos"; DEVELOPMENT_TEAM = ""; };
+ 		name = Release; };
+		TESTS_DEBUG /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PantryPilotTests; SWIFT_VERSION = 5.0; TEST_HOST = ""; };
+ 		name = Debug; };
+		TESTS_RELEASE /* Release */ = {isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PantryPilotTests; SWIFT_VERSION = 5.0; TEST_HOST = ""; };
+ 		name = Release; };
+		UITESTS_DEBUG /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PantryPilotUITests; SWIFT_VERSION = 5.0; TEST_TARGET_NAME = PantryPilot; };
+ 		name = Debug; };
+		UITESTS_RELEASE /* Release */ = {isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PantryPilotUITests; SWIFT_VERSION = 5.0; TEST_TARGET_NAME = PantryPilot; };
+ 		name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		PROJ_BCL /* Build configuration list for PBXProject */ = {isa = XCConfigurationList; buildConfigurations = ( APP_DEBUG, APP_RELEASE ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+		APP_BCL /* Build configuration list for PBXNativeTarget PantryPilot */ = {isa = XCConfigurationList; buildConfigurations = ( APP_DEBUG, APP_RELEASE ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+		TESTS_BCL /* Build configuration list for PBXNativeTarget PantryPilotTests */ = {isa = XCConfigurationList; buildConfigurations = ( TESTS_DEBUG, TESTS_RELEASE ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+		UITESTS_BCL /* Build configuration list for PBXNativeTarget PantryPilotUITests */ = {isa = XCConfigurationList; buildConfigurations = ( UITESTS_DEBUG, UITESTS_RELEASE ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+/* End XCConfigurationList section */
+
+};
+	rootObject = PROJECT;
+}

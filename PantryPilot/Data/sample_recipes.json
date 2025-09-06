@@ -1,0 +1,167 @@
+[
+  {
+    "id": "r1",
+    "title": "Grilled Chicken Salad",
+    "tags": ["high-protein", "american"],
+    "instructions": "Grill chicken, chop veggies, toss with dressing.",
+    "kcal": 550,
+    "macros": {"proteinG": 45, "carbG": 30, "fatG": 25},
+    "containsAllergens": [],
+    "ingredients": [
+      {"name": "chicken breast", "amount": 2, "unit": "pcs", "substitutions": ["chicken thighs"]},
+      {"name": "lettuce", "amount": 1, "unit": "head", "substitutions": ["spinach"]},
+      {"name": "tomato", "amount": 2, "unit": "pcs", "substitutions": []},
+      {"name": "olive oil", "amount": 2, "unit": "tbsp", "substitutions": ["avocado oil"]}
+    ]
+  },
+  {
+    "id": "r2",
+    "title": "Veggie Stir Fry",
+    "tags": ["vegetarian", "asian"],
+    "instructions": "Stir fry mixed vegetables and tofu with soy sauce.",
+    "kcal": 480,
+    "macros": {"proteinG": 22, "carbG": 60, "fatG": 15},
+    "containsAllergens": ["soy"],
+    "ingredients": [
+      {"name": "tofu", "amount": 400, "unit": "g", "substitutions": ["tempeh"]},
+      {"name": "onion", "amount": 1, "unit": "pcs", "substitutions": []},
+      {"name": "broccoli", "amount": 1, "unit": "head", "substitutions": []},
+      {"name": "soy sauce", "amount": 2, "unit": "tbsp", "substitutions": ["tamari"]}
+    ]
+  },
+  {
+    "id": "r3",
+    "title": "Peanut Noodle Bowl",
+    "tags": ["asian"],
+    "instructions": "Cook noodles, toss with peanut sauce and veggies.",
+    "kcal": 650,
+    "macros": {"proteinG": 20, "carbG": 80, "fatG": 25},
+    "containsAllergens": ["peanut"],
+    "ingredients": [
+      {"name": "noodles", "amount": 200, "unit": "g", "substitutions": ["rice noodles"]},
+      {"name": "peanut butter", "amount": 3, "unit": "tbsp", "substitutions": ["tahini"]},
+      {"name": "cucumber", "amount": 1, "unit": "pcs", "substitutions": []}
+    ]
+  },
+  {
+    "id": "r4",
+    "title": "Coconut Curry Lentils",
+    "tags": ["vegetarian", "indian"],
+    "instructions": "Simmer lentils in coconut milk with spices.",
+    "kcal": 520,
+    "macros": {"proteinG": 24, "carbG": 70, "fatG": 15},
+    "containsAllergens": ["coconut"],
+    "ingredients": [
+      {"name": "lentils", "amount": 200, "unit": "g", "substitutions": []},
+      {"name": "coconut milk", "amount": 1, "unit": "can", "substitutions": ["evaporated milk"]},
+      {"name": "curry powder", "amount": 2, "unit": "tbsp", "substitutions": []}
+    ]
+  },
+  {
+    "id": "r5",
+    "title": "Beef Tacos",
+    "tags": ["mexican"],
+    "instructions": "Cook ground beef with spices, assemble tacos.",
+    "kcal": 700,
+    "macros": {"proteinG": 35, "carbG": 55, "fatG": 35},
+    "containsAllergens": [],
+    "ingredients": [
+      {"name": "ground beef", "amount": 500, "unit": "g", "substitutions": ["turkey"]},
+      {"name": "taco shells", "amount": 8, "unit": "pcs", "substitutions": ["tortillas"]},
+      {"name": "tomato", "amount": 2, "unit": "pcs", "substitutions": []}
+    ]
+  },
+  {
+    "id": "r6",
+    "title": "Oatmeal with Berries",
+    "tags": ["breakfast", "vegetarian"],
+    "instructions": "Cook oats, top with berries and honey.",
+    "kcal": 350,
+    "macros": {"proteinG": 10, "carbG": 60, "fatG": 7},
+    "containsAllergens": [],
+    "ingredients": [
+      {"name": "oats", "amount": 80, "unit": "g", "substitutions": []},
+      {"name": "blueberries", "amount": 100, "unit": "g", "substitutions": []}
+    ]
+  },
+  {
+    "id": "r7",
+    "title": "Greek Yogurt Parfait",
+    "tags": ["breakfast"],
+    "instructions": "Layer yogurt with granola and fruit.",
+    "kcal": 300,
+    "macros": {"proteinG": 18, "carbG": 40, "fatG": 6},
+    "containsAllergens": ["dairy"],
+    "ingredients": [
+      {"name": "greek yogurt", "amount": 200, "unit": "g", "substitutions": ["dairy-free yogurt"]},
+      {"name": "granola", "amount": 50, "unit": "g", "substitutions": []}
+    ]
+  },
+  {
+    "id": "r8",
+    "title": "Quinoa Chickpea Bowl",
+    "tags": ["vegetarian", "high-protein"],
+    "instructions": "Cook quinoa, roast chickpeas, assemble bowl with veggies.",
+    "kcal": 600,
+    "macros": {"proteinG": 28, "carbG": 80, "fatG": 16},
+    "containsAllergens": [],
+    "ingredients": [
+      {"name": "quinoa", "amount": 200, "unit": "g", "substitutions": []},
+      {"name": "chickpeas", "amount": 1, "unit": "can", "substitutions": []},
+      {"name": "spinach", "amount": 100, "unit": "g", "substitutions": []}
+    ]
+  },
+  {
+    "id": "r9",
+    "title": "Salmon with Rice",
+    "tags": ["high-protein"],
+    "instructions": "Bake salmon, steam rice, serve with lemon.",
+    "kcal": 650,
+    "macros": {"proteinG": 42, "carbG": 60, "fatG": 22},
+    "containsAllergens": ["fish"],
+    "ingredients": [
+      {"name": "salmon", "amount": 2, "unit": "fillets", "substitutions": []},
+      {"name": "rice", "amount": 200, "unit": "g", "substitutions": []}
+    ]
+  },
+  {
+    "id": "r10",
+    "title": "Turkey Chili",
+    "tags": ["american", "high-protein"],
+    "instructions": "Simmer turkey with beans and spices.",
+    "kcal": 580,
+    "macros": {"proteinG": 40, "carbG": 50, "fatG": 18},
+    "containsAllergens": [],
+    "ingredients": [
+      {"name": "ground turkey", "amount": 500, "unit": "g", "substitutions": []},
+      {"name": "kidney beans", "amount": 1, "unit": "can", "substitutions": ["black beans"]}
+    ]
+  },
+  {
+    "id": "r11",
+    "title": "Pasta Primavera",
+    "tags": ["italian", "vegetarian"],
+    "instructions": "Cook pasta, sauté veggies, toss with olive oil.",
+    "kcal": 620,
+    "macros": {"proteinG": 20, "carbG": 90, "fatG": 18},
+    "containsAllergens": ["gluten"],
+    "ingredients": [
+      {"name": "pasta", "amount": 250, "unit": "g", "substitutions": ["gluten-free pasta"]},
+      {"name": "zucchini", "amount": 1, "unit": "pcs", "substitutions": []}
+    ]
+  },
+  {
+    "id": "r12",
+    "title": "Egg Scramble",
+    "tags": ["breakfast"],
+    "instructions": "Scramble eggs with veggies.",
+    "kcal": 320,
+    "macros": {"proteinG": 20, "carbG": 5, "fatG": 22},
+    "containsAllergens": ["egg"],
+    "ingredients": [
+      {"name": "eggs", "amount": 3, "unit": "pcs", "substitutions": []},
+      {"name": "onion", "amount": 0.5, "unit": "pcs", "substitutions": []}
+    ]
+  }
+]
+

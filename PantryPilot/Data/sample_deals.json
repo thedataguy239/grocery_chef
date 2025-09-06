@@ -1,0 +1,7 @@
+[
+  {"store":"FreshMart","itemName":"chicken thighs","brand":null,"category":"proteins","price":2.99,"unitSize":"lb","validFrom":"2024-01-01T00:00:00Z","validTo":"2026-12-31T00:00:00Z","imageURL":null},
+  {"store":"FreshMart","itemName":"lettuce","brand":null,"category":"produce","price":0.99,"unitSize":"head","validFrom":"2024-01-01T00:00:00Z","validTo":"2026-12-31T00:00:00Z","imageURL":null},
+  {"store":"BudgetFoods","itemName":"rice","brand":null,"category":"grains","price":0.79,"unitSize":"100g","validFrom":"2024-01-01T00:00:00Z","validTo":"2026-12-31T00:00:00Z","imageURL":null},
+  {"store":"BudgetFoods","itemName":"tomato","brand":null,"category":"produce","price":0.59,"unitSize":"pcs","validFrom":"2024-01-01T00:00:00Z","validTo":"2026-12-31T00:00:00Z","imageURL":null}
+]
+

@@ -1,0 +1,7 @@
+[
+  {"name":"rice","category":"grains","location":"pantry","quantity":2.0,"unit":"cup"},
+  {"name":"olive oil","category":"condiments","location":"pantry","quantity":0.5,"unit":"bottle"},
+  {"name":"chicken breast","category":"proteins","location":"fridge","quantity":2.0,"unit":"pcs"},
+  {"name":"lettuce","category":"produce","location":"fridge","quantity":1.0,"unit":"head"}
+]
+
